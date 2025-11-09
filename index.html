@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Para Madison — Una página especial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ====== Reset y variables ====== */
+    :root{
+      --bg:#fff7fb;
+      --card:#ffffff;
+      --accent:#ff6fa3;
+      --accent-2:#ffb3d1;
+      --muted:#6b7280;
+      --shadow: 0 10px 30px rgba(15,15,15,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Montserrat,system-ui,Arial;color:#2b2b2b;background:linear-gradient(180deg,var(--bg),#fff);}
+
+    /* ====== Contenedor principal ====== */
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+
+    header.hero{
+      display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;margin-bottom:28px;
+    }
+
+    .hero .card{
+      background:var(--card);border-radius:18px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+    }
+
+    h1{font-family:'Playfair Display',serif;font-size:40px;margin:0 0 6px}
+    h2{font-size:20px;margin:0 0 12px;color:var(--muted)}
+
+    .intro p{line-height:1.6;margin:0 0 12px}
+
+    /* ====== Tarjeta lateral ====== */
+    .side{
+      display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center;padding:20px
+    }
+    .avatar{
+      width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:42px;box-shadow:0 8px 24px rgba(255,111,163,0.18)
+    }
+    .small{font-size:14px;color:var(--muted)}
+
+    /* ====== Secciones ====== */
+    section{margin:20px 0}
+    .card p{margin:0 0 12px;line-height:1.7}
+
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+
+    /* ====== Poema ====== */
+    .poem{background:linear-gradient(180deg,rgba(255,111,163,0.06),transparent);border-left:4px solid var(--accent);padding:18px;border-radius:12px}
+    .poem p{margin:6px 0;font-style:italic;color:#3b3b3b}
+
+    /* ====== Botones y detalles ====== */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(255,111,163,0.18)}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* ====== Animaciones y corazón ====== */
+    .heart-wrap{display:flex;gap:12px;align-items:center;justify-content:center}
+    .heart{width:72px;height:72px;cursor:pointer;display:inline-block;position:relative;transform-origin:center;transition:transform .16s ease}
+    .heart svg{width:100%;height:100%}
+
+    /* ====== Galería (placeholders) ====== */
+    .gallery{display:flex;gap:12px;flex-wrap:wrap}
+    .photo{flex:1 1 calc(33% - 12px);min-height:120px;border-radius:10px;background:linear-gradient(135deg,#ffeef6,#fff);display:flex;align-items:center;justify-content:center;color:#b84a79;font-weight:600}
+
+    /* ====== Footer ====== */
+    footer{margin-top:34px;text-align:center;color:var(--muted)}
+
+    /* ====== Responsive ====== */
+    @media (max-width:900px){
+      header.hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+      .photo{flex-basis:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="card intro">
+        <h1>Para Madison</h1>
+        <h2>Una página hecha con cariño</h2>
+        <p>Madison, esta página está pensada para ti: para celebrar lo que eres, para recordar momentos, y para decir, en palabras, mucho de lo que siento. Aquí encontrarás textos, recuerdos, un poema y pequeños detalles interactivos para que sonrías.</p>
+        <p>Quiero que cuando entres, sientas un abrazo: cálido, suave y brillante. He puesto muchas palabras porque a veces el corazón necesita que le traduzcan cada latido en frases. Lee, vuelve a leer; comparte con quien quieras o guárdala como un secreto entre los dos.</p>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Sobre ti</h3>
+            <p>Tu risa tiene la misma capacidad que el sol para colorear un día gris. Eres amable, ingeniosa y valiente. En tus ojos hay curiosidad y ternura; en tus palabras, la honestidad que hace que todo a tu alrededor sea mejor.</p>
+            <p>Eres ese mapa en el que siempre quiero encontrar nuevas rutas: un proyecto, una canción, una mirada. En ti se encuentran detalles pequeños —una forma de arquear la ceja, un silencio cuando piensas— que me hacen admirarte más cada día.</p>
+          </div>
+
+          <div class="card poem">
+            <h3>Poema</h3>
+            <p>Madison, nombre que suena a atardecer,</p>
+            <p>caminas con luna en los talones,</p>
+            <p>y cada palabra tuya construye puentes</p>
+            <p>por donde yo quiero caminar siempre.</p>
+            <p>Tu risa es una lámpara encendida</p>
+            <p>en la habitación donde guardo mis miedos,</p>
+            <p>y tu mano —suave— les dice a mis dudas que está bien volver a intentar.</p>
+          </div>
+        </div>
+
+        <section>
+          <h3>Carta larga</h3>
+          <p>Mi amor, mi vida entera:
+
+A veces me cuesta encontrar las palabras exactas para expresar todo lo que siento por ti, porque lo que tú provocas en mí va más allá de cualquier explicación. Desde que llegaste, algo dentro de mí cambió por completo. Mi corazón encontró un nuevo ritmo, uno que late solo por ti. Todo lo que antes era rutina ahora tiene sentido, porque cada día que pasa contigo se convierte en una historia que quiero volver a vivir una y otra vez.
+
+Cuando pienso en ti, se me llena el alma. Me haces sonreír incluso en los momentos más difíciles, y eso es algo que solo una persona especial puede lograr. No tienes idea de cuánto bien le haces a mi vida, ni de cómo logras convertir los días grises en los más hermosos solo con estar presente. Tú no solo eres mi pareja, eres mi mejor amiga, mi confidente, mi paz y mi locura, todo al mismo tiempo.
+
+Me encanta cada detalle de ti. La forma en que te ríes, cómo frunces el ceño cuando te concentras, cómo tus ojos brillan cuando hablas de algo que te apasiona. Me gusta cómo te preocupas por los demás, cómo das sin esperar nada a cambio, cómo siempre tienes una palabra de aliento cuando alguien la necesita. Eres una persona increíble, y cada día me siento más afortunado de tenerte en mi vida.
+
+Tú no eres un simple capítulo en mi historia: eres el libro completo que quiero seguir leyendo por el resto de mis días. Contigo aprendí que el amor no es perfecto, pero sí es real cuando se construye con paciencia, confianza y respeto. Que no se trata solo de los momentos felices, sino de estar juntos incluso cuando las cosas se ponen difíciles. Y créeme, no hay obstáculo que no pueda enfrentar si tú estás a mi lado.
+
+A veces cierro los ojos y me imagino el futuro, y en todos mis planes estás tú. Te imagino riendo, abrazándome, caminando conmigo de la mano mientras la vida pasa, y siento una paz inmensa. Porque sé que no necesito nada más que tu amor para sentirme completo. No busco grandeza, solo quiero seguir compartiendo contigo los pequeños detalles: un mensaje, una llamada, una mirada, un “te amo” al final del día.
+
+Gracias por quedarte cuando pudo haber sido más fácil irte. Gracias por comprenderme incluso cuando yo mismo no me entiendo. Gracias por enseñarme lo que es amar de verdad, sin condiciones ni límites. Eres la razón por la que creo en el amor, en la magia y en el destino. Porque si hay algo que tengo claro, es que el universo fue demasiado bueno conmigo al cruzar tu camino con el mío.
+
+No hay palabras suficientes para describir lo que siento, pero si pudiera resumirlo en una, sería “todo”. Porque eso eres para mí: mi todo. Mi razón para seguir, mi inspiración, mi sueño cumplido. No hay día que no piense en ti ni noche en la que no agradezca tenerte.
+
+Quiero seguir construyendo contigo, paso a paso, con amor y con fe. Quiero seguir viéndote cumplir tus sueños, y estar a tu lado para aplaudirte, apoyarte y levantarte si alguna vez caes. Quiero que sepas que siempre voy a estar aquí, amándote con la misma intensidad del primer día, o quizá más, porque con cada amanecer te amo un poco más.
+
+Eres mi persona favorita, mi destino, mi hogar. Y mientras el mundo siga girando, mi corazón siempre llevará tu nombre.
+
+Te amo más de lo que las palabras pueden decir, más de lo que los ojos pueden ver, más de lo que el tiempo podrá borrar. Te amo hoy, mañana y siempre. ❤️</p>
+        </section>
+
+        <section>
+          <h3>Pequeñas cosas que amo de ti</h3>
+          <ul>
+            <li>La forma en que te concentras cuando algo te apasiona.</li>
+            <li>Tu sentido del humor, capaz de convertir lo cotidiano en motivo de risa.</li>
+            <li>Cuando cantas con el volumen bajo, casi para ti.</li>
+            <li>Tu honestidad —a veces dura, siempre valiente— que es un regalo.</li>
+            <li>La manera en que haces que una tarde cualquiera se sienta especial.</li>
+          </ul>
+        </section>
+
+
+
+      </div>
+
+      <aside class="card side">
+        <div class="avatar">M</div>
+        <div>
+          <div style="font-weight:700;font-size:18px">Madison</div>
+          <div class="small">Para la persona que ilumina mis días</div>
+        </div>
+
+        <div class="heart-wrap" style="margin-top:12px">
+          <div class="heart" id="heartBtn" title="Hazme latir">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path id="heartPath" d="M12 21s-7.5-4.5-10-7.5C-1 9 4.5 4 7.5 6.5 9 8 12 10 12 10s3-2 4.5-3.5C19.5 4 25 9 22 13.5 19.5 16.5 12 21 12 21z" fill="url(#g)" stroke="#b83e6a" stroke-width="0.5"/>
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0%" stop-color="#ff6fa3" />
+                  <stop offset="100%" stop-color="#ffb3d1" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <div style="margin-top:8px;text-align:center">
+          <div class="small">Hoy es un buen día para decir te amo mi racista.</div>
+        </div>
+
+        <div style="width:100%;margin-top:12px">
+          <div style="text-align:left;color:var(--muted);font-size:13px">Detalles:</div>
+          <ul style="text-align:left;margin:8px 0 0 18px;color:#000000">
+            <li>Fecha creada: <strong id="dateText"></strong></li>
+            <li>Autor: Tu novio (negro)</li>
+          </ul>
+        </div>
+      </aside>
+    </header>
+
+
+
+    <section class="card">
+      <h3>Un texto para leer con calma</h3>
+      <p>Si llegaste hasta aquí, gracias. Te propongo una lectura larga: imagina un atardecer, la brisa tibia, el olor a café y un banco en un parque donde no pasa nada extraordinario salvo que se está acompañando. Hablaría de días simples: el sonido de un tren lejano, el crujir de hojas secas, la primera página de un cuaderno nuevo. Esos detalles contienen la vida: es la suma de pequeñas ternuras la que termina por ser un gran amor.</p>
+      <p>Quiero escribir sobre nuestros planes, esos que no necesitan fechas específicas: aprender algo nuevo juntos, plantar una maceta que sobrevivamos los dos, hacer playlists que recojan nuestros estados de ánimo, coleccionar recetas con las que sepamos sorprender al otro. También escribiré sobre cómo me gusta verte cuando ríes sin control y cuando callas para pensar: todo es hermoso.</p>
+      <p>Termino esta sección con una promesa no rimbombante, sino real: estar presente. Estar cuando las cosas se ponen difíciles, celebrar cuando todo sale bien, compartir la rutina y transformar la cotidianidad en algo que tenga sentido para nosotros.</p>
+    </section>
+
+    <footer>
+      <div class="muted">Hecho con cariño:Miguel , tu novio , tu negro y tu esclavo</div>
+    </footer>
+  </div>
+
+  <script>
+    // ====== JavaScript básico para interacción ======
+    document.getElementById('dateText').textContent = new Date().toLocaleDateString();
+
+    const heartBtn = document.getElementById('heartBtn');
+    let beating = false;
+    heartBtn.addEventListener('click', ()=>{
+      beating = !beating;
+      if(beating){
+        heartBtn.style.transform = 'scale(1.06)';
+        popBubbles();
+      } else {
+        heartBtn.style.transform = 'scale(1)';
+      }
+    });
+
+    // Confetti simple (sin librerías) — crea círculos que flotan
+    function popBubbles(){
+      for(let i=0;i<18;i++){
+        const b=document.createElement('div');
+        b.style.position='fixed';
+        b.style.left=(50 + (Math.random()-0.5)*40)+'%';
+        b.style.top=(50 + (Math.random()-0.5)*40)+'%';
+        b.style.width=b.style.height=(6+Math.random()*18)+'px';
+        b.style.borderRadius='50%';
+        b.style.pointerEvents='none';
+        b.style.zIndex=9999;
+        b.style.opacity=1;
+        b.style.transform='translateY(0) rotate(0deg)';
+        b.style.background=['#ff6fa3','#ffb3d1','#ffd6e8','#ff9cc2'][Math.floor(Math.random()*4)];
+        document.body.appendChild(b);
+        const dx = (Math.random()-0.5)*200;
+        const dy = - (100 + Math.random()*250);
+        const rot = (Math.random()-0.5)*720;
+        b.animate([
+          {transform: 'translate(0,0) rotate(0deg)', opacity:1},
+          {transform: `translate(${dx}px, ${dy}px) rotate(${rot}deg)`, opacity:0}
+        ],{duration:900+Math.random()*900,easing:'cubic-bezier(.17,.67,.16,1)'}).onfinish = ()=> b.remove();
+      }
+    }
+
+   
+
+
+  </script>
+</body>
+</html>
